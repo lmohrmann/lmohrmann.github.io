@@ -181,6 +181,12 @@ See <a href="https://ui.adsabs.harvard.edu/public-libraries/O0Q1jhImQ1Cw1C6cJB1J
 
 #### Conference proceedings
 
+* __Gamma-ray emission from young stellar ecosystems__
+  * L. Mohrmann
+  * Proceedings of the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (Gamma 2026).
+  * <a href="https://arxiv.org/abs/2612.29042" target="_blank">arXiv</a>
+<p></p>
+
 * __Particle acceleration in superbubbles: MHD simulations and γ-ray signatures__
   * L. Härer, B. Reville, T. Vieu, J. Hinton, L. Mohrmann, J. Wang
   * Proceedings of the 38th International Cosmic Ray Conference (ICRC), 854 (2023).
